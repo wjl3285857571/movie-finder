@@ -1,0 +1,13 @@
+# 个人偏好覆盖模板
+
+> 用法：复制本文件为 `references/personal.md`（已被 `.gitignore` 忽略，拉取更新不会产生冲突），按需修改下面字段即可。
+> 若存在 `references/personal.md`，其配置优先于 `SKILL.md` 中的默认值。
+
+- **preferred_netdisk**: `quark`（可选：`quark` / `baidu` / `115` / `xunlei` / `aliyun`）
+- **delivery_dir**: `影视/影视资源`（网盘中需已存在）
+- **subtitle_dir**: `~/Downloads/`（字幕下载落盘目录）
+- **quality_priority**: 杜比优先（DV+Atmos > DV > Atmos > 无）→ 分辨率（2160p > 1080p > 720p）→ 档位（Remux > BluRay > WEB-DL > WEBRip > HDTV）
+- **subtitle_priority**: 中英特效 `.sup` > 双语 `.ass` > 官方简体 `.srt`（拒绝机翻）
+- **extra_rules**:
+  - 宁缺毋滥，不拿低码版凑数
+  - 先报规格与推荐，等用户确认后再转存

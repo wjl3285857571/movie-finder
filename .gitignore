@@ -1,0 +1,7 @@
+# 本地个人覆盖与临时产物，不入库
+references/personal.md
+HANDOVER.md
+REVIEW.md
+__pycache__/
+*.pyc
+.DS_Store
